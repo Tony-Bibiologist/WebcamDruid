@@ -15,7 +15,7 @@ Voice-triggered AI object overlays for live streams. Speak a command, and Webcam
 ## Install
 
 ```bash
-git clone <repo-url> WebcamDruid
+git clone https://github.com/Tony-Bibiologist/WebcamDruid.git
 cd WebcamDruid
 python -m venv .venv
 .venv\Scripts\activate        # Windows
