@@ -1,0 +1,4 @@
+name: "cartoon"
+prompt_prefix: "cartoon illustration of"
+prompt_suffix: "vibrant colors, animated style, clean lines"
+negative_prompt: "background, scenery, multiple objects, text, watermark, photorealistic"

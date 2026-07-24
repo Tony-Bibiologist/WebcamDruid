@@ -1,0 +1,63 @@
+voice:
+  wake_word: "summon"
+  wake_word_confidence: 0.7
+  push_to_talk_key: "f8"
+  whisper_model: "small"
+  whisper_device: "cpu"
+  language: "en"
+
+generator:
+  model: "sdxl-turbo"
+  default_style: "sticker"
+  steps_sd15: 15
+  steps_sdxl: 4
+  auto_download: true
+  cache_enabled: true
+  cache_max_items: 100
+  cache_dir: "cache"
+
+compositor:
+  webcam_index: 1
+  fps: 30
+  default_fade_duration: 5.0
+  fade_in_time: 0.5
+  fade_out_time: 1.0
+  show_status_indicator: true
+
+sizing:
+  method: "fixed"
+  llm_model: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  default_size: 256
+  size_map:
+    tiny: 96
+    small: 160
+    medium: 256
+    large: 384
+    huge: 512
+
+output:
+  mode: "overlay"          # "overlay" (browser source) or "composite" (virtual cam/window)
+  virtual_cam_fps: 30
+  virtual_cam_width: 1280
+  virtual_cam_height: 720
+
+control:
+  web_ui_enabled: true
+  web_ui_port: 8765
+  web_ui_host: "127.0.0.1"
+
+logging:
+  level: INFO
+  log_file: logs/webcamdruid.log
+  max_bytes: 10485760
+  backup_count: 3
+
+testing:
+  use_synthetic_webcam: false
+  synthetic_video_path: ""
+  use_synthetic_audio: false
+  synthetic_audio_path: ""
+  use_test_mocks: false
+  mock_transcript: "summon a cat center"
+  mock_object_image_path: "tests/fixtures/test_object.png"
+  mock_object_size: 256

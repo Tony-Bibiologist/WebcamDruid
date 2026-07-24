@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# App runtime
+cache/
+logs/
+*.log
+
+# Local / IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Model / download caches (keep local)
+.u2net/
+
+# Test artifacts
+pytest-full-output.txt
+.coverage
+htmlcov/
+
+# OS
+Thumbs.db

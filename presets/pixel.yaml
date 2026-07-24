@@ -1,0 +1,4 @@
+name: "pixel"
+prompt_prefix: "pixel art sprite of"
+prompt_suffix: "32-bit era, clean pixels, game asset style"
+negative_prompt: "background, scenery, multiple objects, text, watermark, blurry, photorealistic"

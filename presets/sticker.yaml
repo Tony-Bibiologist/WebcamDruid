@@ -1,0 +1,4 @@
+name: "sticker"
+prompt_prefix: "clean vector sticker of"
+prompt_suffix: "bold outlines, flat colors, white border, centered composition"
+negative_prompt: "background, scenery, multiple objects, text, watermark, blurry"

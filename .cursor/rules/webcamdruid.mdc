@@ -1,0 +1,26 @@
+---
+description: Core architecture rules for WebcamDruid
+globs: ["src/**/*.py", "main.py", "tests/**/*.py"]
+---
+
+# WebcamDruid Architecture Rules
+
+## Threading
+- The compositor loop (main thread) MUST never block on image generation
+- Image generation runs in a dedicated thread with queue communication
+- Voice listening is a separate daemon thread
+
+## GPU/VRAM
+- Only SD pipeline + Whisper + rembg may use GPU
+- TinyLlama size classifier MUST use CPU (llama-cpp-python with n_gpu_layers=0)
+- Models stay loaded between generations (no load/unload per request)
+
+## Domain boundaries
+- Voice module produces text transcriptions only — no awareness of images
+- Parser produces structured commands only — no awareness of generation
+- Generator produces RGBA images only — no awareness of positioning
+- Compositor handles ALL visual output (objects + indicators + virtual cam)
+
+## Before coding
+- Read the relevant context doc in `docs/contexts/` before modifying a domain
+- Check `docs/adr/INDEX.md` for decisions that constrain the area you're working on

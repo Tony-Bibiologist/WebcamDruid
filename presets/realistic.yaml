@@ -1,0 +1,4 @@
+name: "realistic"
+prompt_prefix: "photorealistic 3D render of"
+prompt_suffix: "studio lighting, high detail, sharp focus"
+negative_prompt: "background, scenery, multiple objects, text, watermark, blurry, cartoon"
